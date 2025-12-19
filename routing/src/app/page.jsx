@@ -12,6 +12,8 @@ export default async function Home({params, searchParams}) {
       <Link href={"/contact"}>Contact</Link>
       {" "}
       <Link href={"/blogs"}>Blogs</Link>
+      {" "}
+      <Link href={"/files"}>Files</Link>
     </>
   );
 }
