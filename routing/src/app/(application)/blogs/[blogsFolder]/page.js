@@ -1,3 +1,4 @@
+import { notFound } from 'next/navigation';
 import React from 'react'
 
 export async function generateMetadata({params}) {
@@ -11,6 +12,10 @@ export async function generateMetadata({params}) {
 async function page({ params }) {
   console.log(await params)
   const {blogsFolder} = await params;
+  const regex = /^[A-Za-z]+$/;
+  if (!regex.test(blogsFolder)) {
+    notFound();
+  }
   return (
     <div>blog {blogsFolder}</div>
   )

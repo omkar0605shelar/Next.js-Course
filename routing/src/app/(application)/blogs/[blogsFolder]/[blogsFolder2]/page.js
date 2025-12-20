@@ -1,3 +1,4 @@
+import { notFound } from 'next/navigation';
 import React from 'react'
 
 export async function generateMetadata({params}) {
@@ -9,6 +10,9 @@ export async function generateMetadata({params}) {
 
 async function page({params}) {
   const {blogsFolder2} = await params;
+  if(blogsFolder2 === 'test'){
+    notFound();
+  }
   return (
     <div>blog {blogsFolder2}</div>
   )
