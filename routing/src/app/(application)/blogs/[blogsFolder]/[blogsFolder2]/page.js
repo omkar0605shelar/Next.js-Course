@@ -9,12 +9,13 @@ export async function generateMetadata({params}) {
 } 
 
 async function page({params}) {
+  console.log("Blogs page 2");
   const {blogsFolder2} = await params;
   if(blogsFolder2 === 'test'){
     notFound();
   }
   return (
-    <div>blog {blogsFolder2}</div>
+    <div>blog: {blogsFolder2}</div>
   )
 }
 
