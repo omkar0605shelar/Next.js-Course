@@ -1,12 +1,14 @@
-import React from 'react'
+"use client";
+import React from "react";
+import { useState } from "react";
 
-async function Likes() {
-  await new Promise((resolve) => {
-    setTimeout(resolve, 3000);
-  })
+function Likes() {
+  const [likeCount, setLikeCount] = useState(0);
   return (
-    <div>10K Likes</div>
-  )
+    <div onClick={() => setLikeCount(likeCount+1 ) }>
+      {likeCount} Likes
+    </div>
+  );
 }
 
-export default Likes
+export default Likes;

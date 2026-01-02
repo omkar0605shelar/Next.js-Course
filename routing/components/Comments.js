@@ -1,9 +1,6 @@
 import React from 'react'
 
-async function Comments() {
-  await new Promise((resolve) => {
-    setTimeout(resolve, 3000)
-  })
+function Comments() {
   return (
     <div>500 Comments</div>
   )
