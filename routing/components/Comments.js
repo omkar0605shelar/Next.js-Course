@@ -1,8 +1,12 @@
-import React from 'react'
+"use client";
 
 function Comments() {
+  let c = Date.now();
   return (
-    <div>500 Comments</div>
+    <>
+      <div>500 Comments</div>
+      <div>{c}</div>
+    </>
   )
 }
 

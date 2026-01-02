@@ -1,7 +1,8 @@
 # Next.js Course
 
-1. Rendering Paradigms
-2. Static vs Dynamic Rendering
-3. Static Site Generation
-4. What is dynamicParams
-5. What is ISR(Incremental Static Generation)
+1.What is hydration
+2.Causes of Hydration Error 
+3.Data fetching in client componenets
+4.Data fetching in server components
+5.Handling loading state while fetching data
+6.Using suspense to handle loading state
